@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent Nadya — Preview</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="top">
+      <div>
+        <h1>Agent Nadya</h1>
+        <small id="connStatus">Inakagua connection...</small>
+      </div>
+      <input type="password" id="apiKey" placeholder="Gemini API Key (majaribio)" />
+    </header>
+
+    <main id="messages" class="messages">
+      <div class="bubble bot">Habari! Nimeunganishwa na Python brain kupitia /api/chat.</div>
+    </main>
+
+    <form id="chatForm" class="composer">
+      <input type="text" id="prompt" placeholder="Ongea na Agent Nadya..." required />
+      <button type="submit">Tuma</button>
+    </form>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
